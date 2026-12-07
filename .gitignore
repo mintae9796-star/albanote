@@ -1,0 +1,9 @@
+# 데이터·비밀 값·만든 파일은 올리지 않음
+server/pb_data/
+server/*.log
+server/pocketbase.exe
+android/secrets/
+*.apk
+*.jks
+docs/shots/
+*.idsig
